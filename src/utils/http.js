@@ -1,6 +1,4 @@
 import axios from 'axios'
-import { config } from 'zod/v4/core'
-
 const http = axios.create({
   baseURL: 'http://localhost:3000/api',
 })
