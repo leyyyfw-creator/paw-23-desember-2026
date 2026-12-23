@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+    themes:
+        winter --default,
+        sunset --prefersdark;
+}
+@plugin "daisyui/theme" {
+    name: "winter";
+    default: true;
+
+    --color-error: oklch(58.6% 0.253 17.585);
+}
+@plugin "daisyui/theme" {
+    name: "sunset";
+    default: true;
+
+    --color-error: oklch(58.6% 0.253 17.585);
+}
